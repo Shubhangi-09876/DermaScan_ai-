@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+data/
+dermascan_data.zip
+resnet50_best.pt
+*_history.json
+*_test_results.json
+.ipynb_checkpoints/
+report/assets/charts/

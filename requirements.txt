@@ -1,0 +1,10 @@
+torch
+torchvision
+numpy<2
+pandas
+scikit-learn
+pillow
+matplotlib
+gradio
+# optional: only for the --llm flag
+# anthropic
